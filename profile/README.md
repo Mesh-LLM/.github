@@ -38,6 +38,10 @@ Or start your own mesh with a model:
 mesh-llm --model GLM-4.7-Flash
 ```
 
+## Contributing
+
+Read the [contributing guide](../CONTRIBUTING.md) and our [AI tool usage policy](../AI_POLICY.md).
+
 ## Learn more
 
 - Documentation: <https://docs.anarchai.org/>
